@@ -35,7 +35,7 @@ jobs:
 
       - name: Upload Lint report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: lint-report-debug
           path: app/build/reports/lint-results-debug.html
@@ -43,7 +43,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Upload debug APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sugarsnap-widget-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
