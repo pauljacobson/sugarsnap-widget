@@ -2,6 +2,8 @@
 
 A lightweight native Android home-screen widget that displays live blood glucose readings from a [Nightscout](https://nightscout.github.io/) server.
 
+> **Medical Disclaimer:** SugarSnap Widget is an independent, open-source informational display for Nightscout data and is **not a medical device**. Readings may be delayed, stale, or unavailable due to network, server, or OS background restrictions. **Do not make medical, treatment, or insulin dosing decisions based solely on this widget**—always verify readings with your primary CGM receiver, official CGM app, or blood glucose meter.
+
 ## Screenshots
 
 <table>
@@ -141,3 +143,13 @@ android install --apks=app/build/outputs/apk/debug/app-debug.apk
 ```
 
 To sideload onto another device without USB, copy `app/build/outputs/apk/debug/app-debug.apk` to the device and open it to install (allow installing unknown apps when prompted). For daily use on personal devices, build a signed release APK (`assembleRelease` with a local keystore kept outside git) so `android:debuggable` is disabled and R8 minification is enabled.
+
+---
+
+## License
+
+Copyright (C) 2026 Paul Jacobson
+
+This program is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version**.
+
+See [LICENSE](LICENSE) for the full text.
