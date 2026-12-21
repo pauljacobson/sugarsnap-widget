@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SugarSnap Widget</string>
+    <string name="widget_name">Blood Glucose</string>
+    <string name="widget_description">Displays your latest Nightscout blood glucose reading, trend arrow, and reading age.</string>
+    <string name="preview_sgv" translatable="false">118</string>
+    <string name="preview_arrow" translatable="false">→</string>
+    <string name="preview_age">2m ago</string>
+</resources>
